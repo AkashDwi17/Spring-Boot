@@ -2,6 +2,8 @@ package net.engineeringdigest.journalApp.entity;
 
 public class JournalEntry {
     private long id;
+    private String title;
+    private String content;
 
     public long getId() {
         return id;
@@ -26,11 +28,4 @@ public class JournalEntry {
     public void setContent(String content) {
         this.content = content;
     }
-
-    private String title;
-    private String content;
-
-
-
-
 }
